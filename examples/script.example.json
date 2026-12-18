@@ -1,0 +1,56 @@
+{
+  "_说明": "这是《西游记》成片用的 script.json 示例（缩减版）。Agent 写文案后按此结构填入 lines，再让 ImageGen 生成 assets/ 下对应图片，最后运行 build。",
+  "book": {
+    "title": "西游记",
+    "author": "吴承恩",
+    "meta": "明代神魔小说 · 四大名著之一"
+  },
+  "style": {
+    "width": 1080,
+    "height": 1440,
+    "fps": 30,
+    "flash_count": 8,
+    "flash_sec": 0.14,
+    "cover_sec": 1.4,
+    "black_sec": 0.5,
+    "zoom": 0.075,
+    "transition": 0.35
+  },
+  "voice": {
+    "engine": "edge",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "+0%",
+    "pitch": "+0Hz",
+    "volume": "+0%"
+  },
+  "audio": {
+    "bgm": "",
+    "bgm_gain_db": -22.0,
+    "duck": true
+  },
+  "cover_image": "assets/cover.png",
+  "flash_images": [],
+  "lines": [
+    {
+      "cn": "你以为《西游记》是取经故事？其实它是一部写透了职场潜规则的书。",
+      "en": "Think Journey to the West is a quest? It's a manual of workplace rules.",
+      "image_prompt": "一条通往远山的漫长取经路，四个身影渐行渐远，清晨薄雾，冷色调压抑中带一线光，电影级构图留白，无文字无水印，主体避开底部字幕区，竖版9:16",
+      "pause": 0.4,
+      "image": "assets/body/01.png"
+    },
+    {
+      "cn": "你有没有发现一个残酷的规律：凡是没背景的妖怪，全被打死了。",
+      "en": "Notice the brutal pattern: every monster without connections was killed.",
+      "image_prompt": "荒凉山谷里散落的碎石与焦痕，一只孤立无援的小妖背影剪影，阴冷色调，空旷压抑，电影级光影，无文字无水印，主体避开底部字幕区，竖版9:16",
+      "pause": 0.4,
+      "image": "assets/body/02.png"
+    },
+    {
+      "cn": "读懂这一层你就会明白：所谓取经，不过是戴着紧箍学会与现实和解。",
+      "en": "The quest is just learning to make peace with reality, wearing the tight filter.",
+      "image_prompt": "取经人终于走过风雪，前方一扇门透进温暖金光，开阔空间充满希望感，冷色转暖，电影级构图留白，无文字无水印，主体避开底部字幕区，竖版9:16",
+      "pause": 0.5,
+      "image": "assets/body/10.png"
+    }
+  ]
+}

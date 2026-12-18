@@ -1,0 +1,20 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 渲染中间产物（工程目录如在本仓库内时排除）
+work/
+build/
+*_frames/
+_segs/
+_tts/
+_pad/
+concat.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 注意：DEMO/final.mp4 是演示成片，需保留，不忽略
